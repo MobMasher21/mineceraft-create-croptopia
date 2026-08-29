@@ -1,0 +1,32 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "tag": "c:flours"
+    },
+    {
+      "tag": "c:onions"
+    },
+    {
+      "tag": "c:mustard"
+    },
+    {
+      "item": "minecraft:beef"
+    },
+    {
+      "item": "croptopia:pepper"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "minecraft:brown_mushroom"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:beef_wellington"
+    }
+  ]
+}

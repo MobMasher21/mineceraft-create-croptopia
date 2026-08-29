@@ -1,0 +1,35 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "tag": "c:strawberries"
+    },
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "tag": "c:butters"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "tag": "c:vanilla"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:milk"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:wine"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:trifle"
+    }
+  ]
+}

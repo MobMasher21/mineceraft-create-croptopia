@@ -1,0 +1,23 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:jams"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:peanut_butter"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:peanut_butter_and_jam"
+    }
+  ]
+}

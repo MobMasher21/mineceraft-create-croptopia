@@ -1,0 +1,18 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:elderberries"
+    }
+  ],
+  "results": [
+    {
+      "amount": 250,
+      "id": "create_croptopia:elderberry_jam"
+    }
+  ]
+}

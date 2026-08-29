@@ -1,0 +1,18 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "tag": "c:salts"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:milk"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:butter"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "c:crops/kiwi"
+    }
+  ],
+  "processing_time": 100,
+  "results": [
+    {
+      "id": "croptopia:kiwi_seed"
+    },
+    {
+      "chance": 0.2,
+      "id": "croptopia:kiwi_seed"
+    }
+  ]
+}

@@ -1,0 +1,33 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "minecraft:carrot"
+    },
+    {
+      "tag": "c:garlic"
+    },
+    {
+      "item": "minecraft:beef"
+    },
+    {
+      "tag": "c:broccoli"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:olive_oil"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:soy_sauce"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:beef_stir_fry"
+    }
+  ]
+}

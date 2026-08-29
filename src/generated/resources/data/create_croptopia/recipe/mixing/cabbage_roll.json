@@ -1,0 +1,35 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "tag": "croptopia:beef_replacements"
+    },
+    {
+      "tag": "croptopia:beef_replacements"
+    },
+    {
+      "tag": "c:cabbage"
+    },
+    {
+      "tag": "c:cabbage"
+    },
+    {
+      "tag": "c:cabbage"
+    },
+    {
+      "tag": "c:onions"
+    },
+    {
+      "tag": "c:salts"
+    },
+    {
+      "tag": "c:rice"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "id": "croptopia:cabbage_roll"
+    }
+  ]
+}

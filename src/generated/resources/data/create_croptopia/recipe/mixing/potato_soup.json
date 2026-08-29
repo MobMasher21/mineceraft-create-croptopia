@@ -1,0 +1,28 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "tag": "c:flours"
+    },
+    {
+      "item": "minecraft:potato"
+    },
+    {
+      "tag": "c:greenonions"
+    },
+    {
+      "item": "croptopia:bacon"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "minecraft:water"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:potato_soup"
+    }
+  ]
+}

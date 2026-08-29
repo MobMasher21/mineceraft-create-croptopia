@@ -1,150 +1,100 @@
-# Create Mod Addon Template
+# Create: Croptopia Factories
 
-A ready-to-use template for building [Create](https://modrinth.com/mod/create) mod addons with **Java** and **NeoForge 1.21.1**.
+Create: Croptopia Factories is a Minecraft 1.21.1 addon that connects
+[Croptopia](https://www.curseforge.com/minecraft/mc-mods/croptopia) food production to
+[Create](https://www.curseforge.com/minecraft/mc-mods/create). It turns Croptopia drinks,
+sauces, jams, smoothies, and other foods into transportable Create fluids and adds Create
+processing recipes for automating Croptopia meals.
 
-## What's Included
+## Features
 
-- **NeoForge 1.21.1** with Create 6.0.10 dependency
-- **Create Registrate** — Create's registration system, pre-configured
-- **Ponder & Flywheel** — Create's rendering and documentation libraries
-- **JEI** — recipe viewer integration (optional, compile-only)
-- **Mixin support** — pre-configured mixins
-- **GitHub Actions** — automatic builds on push/PR
-- **Gradle 8.10** with configuration cache enabled
+- 41 Croptopia foods represented as Create-compatible fluids.
+- Animated fluid textures for juices, jams, smoothies, soups, sauces, and other foods.
+- Filling and emptying recipes between Croptopia containers and fluid storage.
+- Mechanical Mixing recipes for drinks, ingredients, and prepared foods.
+- Basin Compacting recipes for pressed, baked, and assembled foods.
+- Crushing recipes that recover Croptopia seeds from crops.
+- Milling chile peppers into paprika.
+- Filling toast with any jam and celery with peanut butter.
+- Shared tags for interchangeable milk, jam, flour, dough, and oat ingredients.
 
-## Examples
+The current generated recipe catalog contains:
 
-The template ships small examples of the most common Create addon
-additions. All of their recipes and assets are produced by data generation
-(`./gradlew runData`) into `src/generated/resources` — nothing is hand-written.
+| Processing type | Recipes |
+| --- | ---: |
+| Mixing | 99 |
+| Compacting | 62 |
+| Crushing | 58 |
+| Filling | 43 |
+| Emptying | 41 |
+| Milling | 1 |
+| **Total** | **304** |
 
-- **SU-consuming kinetic block + goggle overlay** — `content/kinetics/CreateCroptopiaKineticBlock` +
-  `CreateCroptopiaKineticBlockEntity`. An encased-shaft-style block that joins the kinetic
-  network and draws Stress Units. Its stress impact is registered on the block in
-  `AllBlocks` via `BlockStressValues.IMPACTS` (from the shared `STRESS_IMPACT` constant).
-  Its model is an inset casing and `CreateCroptopiaShaftRenderer` spins a Create shaft that pokes
-  out of it, so the rotation is actually visible. It overrides `addToGoggleTooltip` to add
-  a live "Drawing stress" readout beneath the default kinetic stats.
-- **Kinetic generator + goggle overlay** — `content/kinetics/CreateCroptopiaGeneratorBlock` +
-  `CreateCroptopiaGeneratorBlockEntity`. The counterpart source: it *adds* stress capacity
-  (`BlockStressValues.CAPACITIES`, registered in `AllBlocks`) and produces rotation via
-  `getGeneratedSpeed()`. Crucially it overrides `initialize()` to call
-  `updateGeneratedRotation()` — without that a generator never pushes its speed into the
-  network and nothing turns. It shares `CreateCroptopiaShaftRenderer` and adds custom lines to the
-  Engineer's Goggles tooltip (`IHaveGoggleInformation#addToGoggleTooltip`).
-- **Display Link source** — `content/display/CreateCroptopiaDisplaySource` + `AllDisplaySources`.
-  A `DisplaySource` that reports a block's kinetic speed onto a Display Board; attached
-  to the generator in `AllBlocks` via `.transform(DisplaySource.displaySource(...))`.
-- **Processing recipes** — `datagen/Example*RecipeGen` for crushing, milling, pressing,
-  cutting, mixing (heated), compacting, filling & emptying (fluids), and deploying,
-  plus **splashing** and **haunting** fan processing.
-- **Sequenced assembly recipe** — `datagen/CreateCroptopiaSequencedAssemblyGen`. An item is
-  processed through a Deployer then a Mechanical Press, looping twice, using a
-  transitional "incomplete" item.
-- **Ponder plugin** — `content/ponder/CreateCroptopiaPonderPlugin` +
-  `CreateCroptopiaPonderScenes`. Wires up Create's in-game animated manual for the addon and
-  is registered client-side in `CreateCroptopia#onClientSetup`. Ships a worked scene driven
-  by the `assets/create_croptopia/ponder/create_croptopia_ponder.nbt` schematic (two Mechanical Arms and
-  a sign), demonstrating base-plate reveal, camera panning, and outlined captions. Its
-  scene text is generated into `en_us.json` through Registrate's lang provider
-  (`CreateCroptopia#registerPonderLang`), so it appears after `./gradlew runData`.
+## Requirements
 
-- **Create-style item tooltip** — the `create_croptopia_item`'s tooltip is authored as lang keys in
-  `assets/create_croptopia/lang/default/tooltips.json` (`.tooltip.summary` +
-  `.tooltip.condition1`/`.behaviour1`). The `ItemDescription` modifier set up on the
-  Registrate in `CreateCroptopia` reads them and adds the "Hold Shift" prompt and highlight
-  styling automatically — no custom `Item` class needed. Wrap words in `_underscores_` to
-  highlight them.
-- **Lang: keys in code, copy in JSON** — like Create, English strings live in hand-authored
-  partials under `assets/create_croptopia/lang/default/` (`interface.json`, `tooltips.json`), while
-  `Lang` holds only translation keys. `datagen/CreateCroptopiaLangMerger` merges the partials into the
-  `en_us.json` that Registrate generates for block/item names, so `./gradlew runData` writes a
-  single lang file. Add copy by editing a partial (or dropping a new one and listing it in
-  `CreateCroptopiaLangMerger`) — never by putting English in Java.
-- **Additional languages** — `assets/create_croptopia/lang/de_de.json` is a worked German
-  translation. Registrate only *generates* `en_us`, so every other language is a plain static
-  file (exactly how Create ships its Crowdin translations): copy the keys from the generated
-  `en_us.json`, translate the values, and Minecraft overlays them when that language is
-  selected, falling back to `en_us` for any key you leave out. It needs no datagen — the file
-  is loaded as-is. (`_underscores_` and `%s` placeholders must be kept in the translation.)
+- Minecraft 1.21.1
+- NeoForge 21.1 or newer
+- Create 6.0.9–6.0.x
+- Croptopia
+- EpheroLib
 
-Item models borrow existing vanilla textures so the template builds with **no `.png`
-files of its own** — swap the textures in `AllItems`/`AllBlocks` for your own art.
+This is a NeoForge mod and is not intended for Fabric or Forge installations.
 
-## Getting Started
+## Installation
 
-### Quickest: scaffold with create-addon-cli
+1. Install NeoForge for Minecraft 1.21.1.
+2. Install Create, Croptopia, and EpheroLib.
+3. Place the Create: Croptopia Factories JAR in the instance's `mods` folder.
+4. Start Minecraft.
 
-Use the [create-addon-cli](https://github.com/StaticFX/create-addon-cli) tool for quick scaffolding
+Recipe viewers such as JEI are optional but useful for browsing the added processing
+recipes.
+
+## Building from source
+
+The project requires Java 21. Clone the repository and run the appropriate Gradle wrapper
+command from its root.
+
+On Windows:
+
+```powershell
+.\gradlew.bat build
+```
+
+On Linux or macOS:
 
 ```bash
-npm create addon-cli@latest
-# or
-npx create-addon-cli my-mod --name "Sick Mod"
+./gradlew build
 ```
 
-It clones this template and rebrands every `Example` / `create_croptopia` reference to your
-mod. The scaffolder lives in its own repo,
-[`create-addon-cli`](https://github.com/StaticFX/create-addon-cli). Skip straight to
-[Build and run](#build-and-run).
+The built JAR is written to `build/libs`.
 
-### Or: use the GitHub template
+Useful development tasks:
 
-#### 1. Use this template
-
-Click **"Use this template"** on GitHub, or clone and rename.
-
-#### 2. Rename it to your mod
-
-Run the bootstrap task once — it rewrites every `Example` / `create_croptopia` reference,
-moves the Java package, renames the `Example*` classes and the mixin config, and
-clears `src/generated`:
-
-```bash
-./gradlew renameMod --name "Sick Mod"
-# optional overrides:
-./gradlew renameMod --name "Sick Mod" --id sickmod --group com.acme.sickmod
-```
-`--id` defaults to the name lowercased (`sickmod`); `--group` defaults to
-`com.example.<id>`. Commit or stash first — it edits files in place; review the
-result with `git diff`. Once you're happy, delete `gradle/rename-mod.gradle` and its
-`apply from:` line in `build.gradle`, then regenerate assets with `./gradlew runData`.
-
-*!! Be sure to rerun the data gen after renaming your mod: `./gradlew runData` !!*
-
-
-Finish up in `gradle.properties` (author, description, version, license):
-
-```properties
-mod_version=0.1.0
-mod_authors=YourName
-mod_description=Your mod description.
-mod_license=MIT
+```text
+runClient    Launch the development client
+runServer    Launch the development server
+runData      Regenerate recipes, tags, language files, and atlas data
 ```
 
-<details>
-<summary>Prefer to rename by hand?</summary>
+Data generation writes its results under `src/generated/resources`. Those recipes, tags,
+language files, and atlas definitions are part of the mod: after running `runData`, include
+the resulting files in the same commit as the source changes.
 
-1. Edit `mod_id` / `mod_name` / `mod_group_id` in `gradle.properties`
-2. Rename `src/main/java/com/example/create_croptopia/` to match your `mod_group_id`
-3. Update `CreateCroptopia.java` — change `ID` to your `mod_id`
-4. Rename `src/main/resources/create_croptopia.mixins.json` to `{mod_id}.mixins.json` and
-   update the `package` path inside it
-</details>
+## Project structure
 
-### Build and run
+- `AllFluids.java` contains the complete fluid catalog.
+- `FluidDefinition.java` describes registration and container-conversion metadata.
+- `datagen/` contains recipe, tag, and texture-atlas generators.
+- `src/main/resources/assets/create_croptopia/textures/fluid/` contains the animated base
+  textures.
+- `src/generated/resources/` contains generated recipes, tags, language, and atlas data.
 
-```bash
-./gradlew build          # Build the mod
-./gradlew runClient      # Launch Minecraft with your mod
-./gradlew runServer      # Launch a dedicated server
-./gradlew runData        # Run data generators
-```
+## Contributing
 
-## Where to start?
-
-1. Go into your CreateCroptopia.java class to get a quick overview over what is defined and where exactly.
+Bug reports and pull requests are welcome. When changing recipes, please verify that
+`runData` completes successfully and test the affected recipes in a development client.
 
 ## License
 
-This template is provided under the [MIT License](LICENSE). Your mod built from this template can use any license you choose.
+Create: Croptopia Factories is available under the [MIT License](LICENSE).

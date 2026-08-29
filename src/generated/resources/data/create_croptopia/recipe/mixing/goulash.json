@@ -1,0 +1,35 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "tag": "croptopia:beef_replacements"
+    },
+    {
+      "tag": "croptopia:beef_replacements"
+    },
+    {
+      "tag": "croptopia:pork_replacements"
+    },
+    {
+      "tag": "croptopia:pork_replacements"
+    },
+    {
+      "tag": "c:cabbage"
+    },
+    {
+      "tag": "c:cabbage"
+    },
+    {
+      "tag": "c:tomatoes"
+    },
+    {
+      "tag": "c:onions"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:goulash"
+    }
+  ]
+}

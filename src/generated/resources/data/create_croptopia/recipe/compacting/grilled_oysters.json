@@ -1,0 +1,30 @@
+{
+  "type": "create:compacting",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "tag": "c:cheeses"
+    },
+    {
+      "tag": "c:garlic"
+    },
+    {
+      "tag": "c:lemons"
+    },
+    {
+      "tag": "c:salts"
+    },
+    {
+      "tag": "c:oysters"
+    },
+    {
+      "tag": "c:oysters"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "id": "croptopia:grilled_oysters"
+    }
+  ]
+}

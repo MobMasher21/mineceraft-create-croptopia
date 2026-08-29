@@ -1,0 +1,18 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "tag": "c:celery"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:peanut_butter"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:peanut_butter_with_celery"
+    }
+  ]
+}

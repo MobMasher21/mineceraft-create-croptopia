@@ -1,0 +1,35 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "tag": "c:salts"
+    },
+    {
+      "item": "croptopia:pepper"
+    },
+    {
+      "tag": "croptopia:beef_mutton"
+    },
+    {
+      "item": "minecraft:potato"
+    },
+    {
+      "tag": "c:tomatoes"
+    },
+    {
+      "tag": "c:garlic"
+    },
+    {
+      "tag": "c:onions"
+    },
+    {
+      "tag": "c:corn"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:shepherds_pie"
+    }
+  ]
+}

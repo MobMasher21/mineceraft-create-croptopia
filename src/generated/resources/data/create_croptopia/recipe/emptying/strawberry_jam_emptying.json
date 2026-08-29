@@ -1,0 +1,14 @@
+{
+  "type": "create:emptying",
+  "ingredients": [
+    {
+      "item": "croptopia:strawberry_jam"
+    }
+  ],
+  "results": [
+    {
+      "amount": 250,
+      "id": "create_croptopia:strawberry_jam"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:raspberries"
+    }
+  ],
+  "results": [
+    {
+      "amount": 250,
+      "id": "create_croptopia:raspberry_jam"
+    }
+  ]
+}

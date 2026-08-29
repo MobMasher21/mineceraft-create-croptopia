@@ -1,0 +1,15 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:molasses"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:molasses"
+    }
+  ]
+}

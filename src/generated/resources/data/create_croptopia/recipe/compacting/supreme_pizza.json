@@ -1,0 +1,28 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "c:foods/dough"
+    },
+    {
+      "tag": "c:cheeses"
+    },
+    {
+      "tag": "c:tomatoes"
+    },
+    {
+      "tag": "c:olives"
+    },
+    {
+      "tag": "c:bellpeppers"
+    },
+    {
+      "tag": "croptopia:meat_replacements"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:supreme_pizza"
+    }
+  ]
+}

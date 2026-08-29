@@ -1,0 +1,22 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "tag": "c:yams"
+    },
+    {
+      "tag": "c:vanilla"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 500,
+      "tag": "create_croptopia:milk"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:yam_jam"
+    }
+  ]
+}

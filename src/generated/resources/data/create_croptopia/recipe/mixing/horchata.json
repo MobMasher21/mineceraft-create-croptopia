@@ -1,0 +1,28 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "tag": "c:rice"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:limes"
+    },
+    {
+      "tag": "c:almonds"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "minecraft:water"
+    }
+  ],
+  "results": [
+    {
+      "amount": 250,
+      "id": "create_croptopia:horchata"
+    }
+  ]
+}

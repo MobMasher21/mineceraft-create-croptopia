@@ -1,0 +1,25 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:flours"
+    },
+    {
+      "tag": "c:cinnamon"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:milk"
+    }
+  ],
+  "results": [
+    {
+      "count": 3,
+      "id": "croptopia:churros"
+    }
+  ]
+}

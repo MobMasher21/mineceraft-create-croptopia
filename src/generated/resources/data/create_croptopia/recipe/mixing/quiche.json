@@ -1,0 +1,28 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "tag": "c:spinach"
+    },
+    {
+      "tag": "c:flours"
+    },
+    {
+      "tag": "c:onions"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:milk"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:quiche"
+    }
+  ]
+}

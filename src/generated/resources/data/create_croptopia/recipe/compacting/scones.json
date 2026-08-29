@@ -1,0 +1,29 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "tag": "c:vanilla"
+    },
+    {
+      "tag": "c:blueberries"
+    },
+    {
+      "tag": "c:salts"
+    },
+    {
+      "tag": "c:flours"
+    },
+    {
+      "item": "minecraft:sugar"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "id": "croptopia:scones"
+    }
+  ]
+}

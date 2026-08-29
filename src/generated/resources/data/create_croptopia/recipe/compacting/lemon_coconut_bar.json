@@ -1,0 +1,29 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:lemons"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "tag": "c:butters"
+    },
+    {
+      "tag": "c:coconuts"
+    },
+    {
+      "tag": "c:flours"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "id": "croptopia:lemon_coconut_bar"
+    }
+  ]
+}

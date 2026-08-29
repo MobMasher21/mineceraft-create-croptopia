@@ -1,0 +1,33 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "croptopia:olive_oil"
+    },
+    {
+      "tag": "c:flours"
+    },
+    {
+      "tag": "c:butters"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:milk"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "minecraft:water"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:dauphine_potatoes"
+    },
+    {
+      "id": "minecraft:glass_bottle"
+    }
+  ]
+}

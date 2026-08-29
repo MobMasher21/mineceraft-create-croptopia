@@ -1,0 +1,22 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "tag": "c:limes"
+    },
+    {
+      "tag": "c:salts"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:milk"
+    }
+  ],
+  "results": [
+    {
+      "count": 4,
+      "id": "croptopia:crema"
+    }
+  ]
+}

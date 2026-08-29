@@ -1,0 +1,22 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "tag": "croptopia:chicken_replacements"
+    },
+    {
+      "tag": "c:lemons"
+    },
+    {
+      "tag": "c:chile_peppers"
+    },
+    {
+      "tag": "c:tomatoes"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:lemon_chicken"
+    }
+  ]
+}

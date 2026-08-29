@@ -1,0 +1,26 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "tag": "c:noodles"
+    },
+    {
+      "tag": "c:chile_peppers"
+    },
+    {
+      "tag": "croptopia:chicken_replacements"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:olive_oil"
+    }
+  ],
+  "results": [
+    {
+      "amount": 250,
+      "id": "create_croptopia:chicken_and_noodles"
+    }
+  ]
+}

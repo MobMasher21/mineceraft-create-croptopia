@@ -1,0 +1,17 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "c:olives"
+    },
+    {
+      "tag": "c:olives"
+    }
+  ],
+  "results": [
+    {
+      "amount": 250,
+      "id": "create_croptopia:olive_oil"
+    }
+  ]
+}

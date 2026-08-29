@@ -1,0 +1,30 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "tag": "c:onions"
+    },
+    {
+      "tag": "c:garlic"
+    },
+    {
+      "item": "croptopia:pepper"
+    },
+    {
+      "tag": "c:salts"
+    },
+    {
+      "item": "minecraft:pumpkin"
+    },
+    {
+      "item": "minecraft:pumpkin"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "id": "croptopia:pumpkin_soup"
+    }
+  ]
+}

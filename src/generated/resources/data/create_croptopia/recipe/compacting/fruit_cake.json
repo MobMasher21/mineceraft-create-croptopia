@@ -1,0 +1,35 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "c:fruits"
+    },
+    {
+      "tag": "c:salts"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:lemons"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "tag": "c:pecans"
+    },
+    {
+      "tag": "c:cinnamon"
+    },
+    {
+      "tag": "c:nutmegs"
+    }
+  ],
+  "results": [
+    {
+      "count": 3,
+      "id": "croptopia:fruit_cake"
+    }
+  ]
+}

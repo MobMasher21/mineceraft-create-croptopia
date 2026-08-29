@@ -1,0 +1,26 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "tag": "c:salts"
+    },
+    {
+      "item": "croptopia:pepper"
+    },
+    {
+      "tag": "c:butters"
+    },
+    {
+      "tag": "c:greenbeans"
+    },
+    {
+      "tag": "c:gingers"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:buttered_green_beans"
+    }
+  ]
+}

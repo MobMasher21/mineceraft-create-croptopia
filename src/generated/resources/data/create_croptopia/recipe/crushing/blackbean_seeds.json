@@ -1,0 +1,18 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "c:crops/blackbean"
+    }
+  ],
+  "processing_time": 100,
+  "results": [
+    {
+      "id": "croptopia:blackbean_seed"
+    },
+    {
+      "chance": 0.2,
+      "id": "croptopia:blackbean_seed"
+    }
+  ]
+}

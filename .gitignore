@@ -5,11 +5,9 @@
 *.iws
 out/
 
-# Kotlin
-.kotlin/
-
 # Gradle
 .gradle/
+.gradle-user-home/
 build/
 **/build/
 
@@ -17,9 +15,9 @@ build/
 run/
 runs/
 
-# Generated resources cache
+# Datagen cache only. The generated recipes, tags, atlas, and language files
+# under src/generated/resources are part of the mod and must remain trackable.
 /src/generated/resources/.cache/
-/src/generated/.cache/
 
 # OS files
 .DS_Store
@@ -35,8 +33,3 @@ Thumbs.db
 *.zip
 *.tar.gz
 !gradle-wrapper.jar
-
-# Extracted assets
-/assets/
-/data/
-/META-INF/

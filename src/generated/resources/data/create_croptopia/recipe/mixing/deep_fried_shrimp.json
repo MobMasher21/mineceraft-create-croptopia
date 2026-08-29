@@ -1,0 +1,24 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "tag": "c:shrimp"
+    },
+    {
+      "tag": "c:shrimp"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "id": "croptopia:deep_fried_shrimp"
+    }
+  ]
+}

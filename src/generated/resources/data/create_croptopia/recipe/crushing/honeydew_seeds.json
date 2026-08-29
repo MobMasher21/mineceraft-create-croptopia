@@ -1,0 +1,18 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "c:crops/honeydew"
+    }
+  ],
+  "processing_time": 100,
+  "results": [
+    {
+      "id": "croptopia:honeydew_seed"
+    },
+    {
+      "chance": 0.2,
+      "id": "croptopia:honeydew_seed"
+    }
+  ]
+}

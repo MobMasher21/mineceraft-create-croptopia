@@ -1,0 +1,18 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "c:crops/ginger"
+    }
+  ],
+  "processing_time": 100,
+  "results": [
+    {
+      "id": "croptopia:ginger_seed"
+    },
+    {
+      "chance": 0.2,
+      "id": "croptopia:ginger_seed"
+    }
+  ]
+}

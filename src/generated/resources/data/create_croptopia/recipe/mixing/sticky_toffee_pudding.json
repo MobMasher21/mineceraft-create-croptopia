@@ -1,0 +1,38 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "tag": "c:dates"
+    },
+    {
+      "tag": "c:salts"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:butters"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "tag": "c:vanilla"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "minecraft:water"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:whipping_cream"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:sticky_toffee_pudding"
+    }
+  ]
+}

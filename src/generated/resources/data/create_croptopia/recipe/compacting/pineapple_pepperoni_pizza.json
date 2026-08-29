@@ -1,0 +1,28 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "c:foods/dough"
+    },
+    {
+      "tag": "c:cheeses"
+    },
+    {
+      "tag": "c:tomatoes"
+    },
+    {
+      "tag": "c:pineapples"
+    },
+    {
+      "tag": "c:pineapples"
+    },
+    {
+      "tag": "c:pepperoni"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:pineapple_pepperoni_pizza"
+    }
+  ]
+}

@@ -1,0 +1,23 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "minecraft:porkchop"
+    },
+    {
+      "tag": "c:cabbage"
+    },
+    {
+      "tag": "c:onions"
+    },
+    {
+      "tag": "c:tortillas"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:carnitas"
+    }
+  ]
+}

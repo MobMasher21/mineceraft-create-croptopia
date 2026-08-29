@@ -1,0 +1,39 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "croptopia:whipping_cream"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:vanilla"
+    },
+    {
+      "tag": "c:flours"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:milk"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:rum"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "id": "croptopia:tres_leche_cake"
+    },
+    {
+      "id": "minecraft:bowl"
+    }
+  ]
+}

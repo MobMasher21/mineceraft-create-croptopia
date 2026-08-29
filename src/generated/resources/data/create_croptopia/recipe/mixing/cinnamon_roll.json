@@ -1,0 +1,40 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "tag": "c:foods/dough"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "tag": "c:butters"
+    },
+    {
+      "tag": "c:salts"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:cinnamon"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:milk"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:whipping_cream"
+    }
+  ],
+  "results": [
+    {
+      "count": 3,
+      "id": "croptopia:cinnamon_roll"
+    }
+  ]
+}

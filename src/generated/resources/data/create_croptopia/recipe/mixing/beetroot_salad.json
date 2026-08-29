@@ -1,0 +1,28 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "minecraft:beetroot"
+    },
+    {
+      "item": "minecraft:beetroot"
+    },
+    {
+      "item": "minecraft:beetroot"
+    },
+    {
+      "tag": "c:lettuce"
+    },
+    {
+      "tag": "c:cheeses"
+    },
+    {
+      "tag": "c:lemons"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:beetroot_salad"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "c:vanilla"
+    },
+    {
+      "item": "minecraft:pumpkin"
+    },
+    {
+      "tag": "c:cinnamon"
+    },
+    {
+      "tag": "c:butters"
+    },
+    {
+      "tag": "c:flours"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:salts"
+    },
+    {
+      "item": "minecraft:egg"
+    }
+  ],
+  "results": [
+    {
+      "count": 3,
+      "id": "croptopia:pumpkin_bars"
+    }
+  ]
+}

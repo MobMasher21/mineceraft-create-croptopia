@@ -1,0 +1,92 @@
+{
+  "sources": [
+    {
+      "type": "minecraft:single",
+      "resource": "create_croptopia:fluid/molasses_still"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_croptopia:fluid/molasses_flow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_croptopia:fluid/juice_still"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_croptopia:fluid/juice_flow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_croptopia:fluid/soy_milk_still"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_croptopia:fluid/soy_milk_flow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_croptopia:fluid/smoothie_still"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_croptopia:fluid/smoothie_flow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_croptopia:fluid/jam_still"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_croptopia:fluid/jam_flow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_croptopia:fluid/pumpkin_spice_latte_still"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_croptopia:fluid/pumpkin_spice_latte_flow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_croptopia:fluid/oatmeal_still"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_croptopia:fluid/oatmeal_flow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_croptopia:fluid/leek_soup_still"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_croptopia:fluid/leek_soup_flow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_croptopia:fluid/yoghurt_still"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_croptopia:fluid/yoghurt_flow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_croptopia:fluid/chicken_and_noodles_still"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_croptopia:fluid/chicken_and_noodles_flow"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_croptopia:fluid/whipping_cream_still"
+    },
+    {
+      "type": "minecraft:single",
+      "resource": "create_croptopia:fluid/whipping_cream_flow"
+    }
+  ]
+}

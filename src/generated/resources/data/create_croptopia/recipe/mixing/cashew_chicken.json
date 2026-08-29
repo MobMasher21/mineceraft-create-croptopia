@@ -1,0 +1,27 @@
+{
+  "type": "create:mixing",
+  "ingredients": [
+    {
+      "item": "minecraft:cooked_chicken"
+    },
+    {
+      "item": "minecraft:carrot"
+    },
+    {
+      "tag": "c:cabbage"
+    },
+    {
+      "tag": "c:cashews"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:soy_sauce"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:cashew_chicken"
+    }
+  ]
+}

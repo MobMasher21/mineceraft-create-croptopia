@@ -1,0 +1,18 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "tag": "c:toasts"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:jams"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:toast_with_jam"
+    }
+  ]
+}

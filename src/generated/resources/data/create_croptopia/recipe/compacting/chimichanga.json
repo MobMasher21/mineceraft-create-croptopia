@@ -1,0 +1,16 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "croptopia:burrito"
+    },
+    {
+      "tag": "c:flours"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:chimichanga"
+    }
+  ]
+}

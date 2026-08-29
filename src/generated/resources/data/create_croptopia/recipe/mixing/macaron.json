@@ -1,0 +1,27 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "tag": "c:almonds"
+    },
+    {
+      "tag": "c:almonds"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "id": "croptopia:macaron"
+    }
+  ]
+}

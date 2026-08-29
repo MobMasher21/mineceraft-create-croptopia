@@ -1,0 +1,26 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "croptopia:meat_replacements"
+    },
+    {
+      "tag": "c:bellpeppers"
+    },
+    {
+      "tag": "c:tomatoes"
+    },
+    {
+      "tag": "c:onions"
+    },
+    {
+      "tag": "c:cheeses"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "id": "croptopia:fajitas"
+    }
+  ]
+}

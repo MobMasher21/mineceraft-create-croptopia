@@ -1,0 +1,18 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "c:crops/blackberry"
+    }
+  ],
+  "processing_time": 100,
+  "results": [
+    {
+      "id": "croptopia:blackberry_seed"
+    },
+    {
+      "chance": 0.2,
+      "id": "croptopia:blackberry_seed"
+    }
+  ]
+}

@@ -1,0 +1,18 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "c:crops/onion"
+    }
+  ],
+  "processing_time": 100,
+  "results": [
+    {
+      "id": "croptopia:onion_seed"
+    },
+    {
+      "chance": 0.2,
+      "id": "croptopia:onion_seed"
+    }
+  ]
+}

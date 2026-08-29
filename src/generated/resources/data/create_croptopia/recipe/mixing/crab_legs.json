@@ -1,0 +1,30 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "tag": "c:butters"
+    },
+    {
+      "tag": "c:garlic"
+    },
+    {
+      "tag": "c:salts"
+    },
+    {
+      "item": "croptopia:pepper"
+    },
+    {
+      "tag": "c:crabs"
+    },
+    {
+      "tag": "c:crabs"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "id": "croptopia:crab_legs"
+    }
+  ]
+}

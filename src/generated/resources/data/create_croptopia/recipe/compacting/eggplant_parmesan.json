@@ -1,0 +1,34 @@
+{
+  "type": "create:compacting",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "tag": "c:basil"
+    },
+    {
+      "tag": "c:eggplants"
+    },
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "tag": "c:cheeses"
+    },
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "item": "croptopia:pepper"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:olive_oil"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:eggplant_parmesan"
+    }
+  ]
+}

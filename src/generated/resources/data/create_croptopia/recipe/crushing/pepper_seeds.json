@@ -1,0 +1,18 @@
+{
+  "type": "create:crushing",
+  "ingredients": [
+    {
+      "tag": "c:crops/pepper"
+    }
+  ],
+  "processing_time": 100,
+  "results": [
+    {
+      "id": "croptopia:pepper_seed"
+    },
+    {
+      "chance": 0.2,
+      "id": "croptopia:pepper_seed"
+    }
+  ]
+}

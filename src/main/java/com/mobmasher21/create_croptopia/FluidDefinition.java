@@ -40,7 +40,7 @@ public final class FluidDefinition {
      * <p>Callers should use {@link #tinted} or {@link #textured}; keeping this constructor
      * private ensures all definitions follow one of the two supported rendering modes.</p>
      *
-     * @param name registry path in the Create: Croptopia namespace
+     * @param name registry path in the Create: Croptopia Factories namespace
      * @param displayName generated English display name
      * @param filledItemID item produced by filling and consumed by emptying
      * @param emptyContainer item consumed during filling
@@ -91,7 +91,7 @@ public final class FluidDefinition {
      * <p>For example, all juices can use {@code juice_still.png} and
      * {@code juice_flow.png}, while their individual ARGB colors distinguish them.</p>
      *
-     * @param name registry path in the Create: Croptopia namespace
+     * @param name registry path in the Create: Croptopia Factories namespace
      * @param displayName generated English display name
      * @param filledItemID external filled-food item identifier
      * @param emptyContainer container consumed by the filling recipe

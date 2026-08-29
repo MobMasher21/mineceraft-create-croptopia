@@ -1,0 +1,24 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "c:raisins"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:flours"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:oatmeal"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:raisin_oatmeal_cookie"
+    }
+  ]
+}

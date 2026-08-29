@@ -1,0 +1,18 @@
+{
+  "type": "create:filling",
+  "ingredients": [
+    {
+      "item": "minecraft:bowl"
+    },
+    {
+      "type": "neoforge:single",
+      "amount": 250,
+      "fluid": "create_croptopia:oatmeal"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:oatmeal"
+    }
+  ]
+}

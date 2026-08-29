@@ -1,0 +1,31 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "c:oat"
+    },
+    {
+      "tag": "c:flours"
+    },
+    {
+      "tag": "c:salts"
+    },
+    {
+      "item": "minecraft:sugar"
+    },
+    {
+      "tag": "c:butters"
+    },
+    {
+      "tag": "c:cinnamon"
+    },
+    {
+      "tag": "c:rhubarb"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:rhubarb_crisp"
+    }
+  ]
+}

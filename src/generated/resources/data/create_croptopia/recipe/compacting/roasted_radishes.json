@@ -1,0 +1,29 @@
+{
+  "type": "create:compacting",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "tag": "c:radishes"
+    },
+    {
+      "tag": "c:garlic"
+    },
+    {
+      "tag": "c:salts"
+    },
+    {
+      "item": "croptopia:pepper"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:olive_oil"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "id": "croptopia:roasted_radishes"
+    }
+  ]
+}

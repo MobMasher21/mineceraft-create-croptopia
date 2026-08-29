@@ -1,0 +1,29 @@
+{
+  "type": "create:compacting",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "item": "minecraft:egg"
+    },
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "tag": "c:flours"
+    },
+    {
+      "tag": "croptopia:pork_replacements"
+    },
+    {
+      "tag": "c:cheeses"
+    },
+    {
+      "tag": "c:butters"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:croque_madame"
+    }
+  ]
+}

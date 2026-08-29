@@ -1,0 +1,23 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "minecraft:dried_kelp"
+    },
+    {
+      "tag": "c:rice"
+    },
+    {
+      "tag": "c:onions"
+    },
+    {
+      "tag": "c:tuna"
+    }
+  ],
+  "results": [
+    {
+      "count": 2,
+      "id": "croptopia:tuna_roll"
+    }
+  ]
+}

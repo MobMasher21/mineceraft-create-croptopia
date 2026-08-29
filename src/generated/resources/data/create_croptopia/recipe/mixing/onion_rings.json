@@ -1,0 +1,25 @@
+{
+  "type": "create:mixing",
+  "heat_requirement": "heated",
+  "ingredients": [
+    {
+      "tag": "c:salts"
+    },
+    {
+      "tag": "c:flours"
+    },
+    {
+      "tag": "c:onions"
+    },
+    {
+      "type": "neoforge:tag",
+      "amount": 250,
+      "tag": "create_croptopia:olive_oil"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:onion_rings"
+    }
+  ]
+}

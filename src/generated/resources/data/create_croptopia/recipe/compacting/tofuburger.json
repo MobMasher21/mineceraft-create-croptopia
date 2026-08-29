@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "tag": "c:lettuce"
+    },
+    {
+      "tag": "c:onions"
+    },
+    {
+      "tag": "c:tofu"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:tofuburger"
+    }
+  ]
+}

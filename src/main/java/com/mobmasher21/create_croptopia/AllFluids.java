@@ -6,7 +6,7 @@ import net.minecraft.world.item.Items;
 import java.util.List;
 
 /**
- * Central registry and data catalog for every fluid added by Create: Croptopia.
+ * Central registry and data catalog for every fluid added by Create: Croptopia Factories.
  *
  * <p>Each {@link FluidDefinition} both registers its virtual fluid and supplies the
  * metadata consumed by recipe and texture-atlas data generation. Add new definitions

@@ -1,0 +1,19 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "item": "minecraft:bread"
+    },
+    {
+      "tag": "c:cheeses"
+    },
+    {
+      "tag": "croptopia:beef_replacements"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:cheeseburger"
+    }
+  ]
+}

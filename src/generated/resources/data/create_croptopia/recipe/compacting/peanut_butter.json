@@ -1,0 +1,17 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "c:peanuts"
+    },
+    {
+      "tag": "c:peanuts"
+    }
+  ],
+  "results": [
+    {
+      "amount": 500,
+      "id": "create_croptopia:peanut_butter"
+    }
+  ]
+}

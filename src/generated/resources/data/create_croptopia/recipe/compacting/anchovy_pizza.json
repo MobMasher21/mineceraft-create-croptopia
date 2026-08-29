@@ -1,0 +1,22 @@
+{
+  "type": "create:compacting",
+  "ingredients": [
+    {
+      "tag": "c:tomatoes"
+    },
+    {
+      "tag": "c:cheeses"
+    },
+    {
+      "tag": "c:foods/dough"
+    },
+    {
+      "tag": "c:anchovies"
+    }
+  ],
+  "results": [
+    {
+      "id": "croptopia:anchovy_pizza"
+    }
+  ]
+}
